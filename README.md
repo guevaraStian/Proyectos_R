@@ -2,7 +2,7 @@
 <h1 style="font-size: 3em; color: #FF0000;">•  PROYECTOS EN R </h1> 
 
 En este repositorio hay diferentes software en el lenguaje de programacion R organizados de un nivel de dificultad bajo a un nivel de dificultad alto.
-Los pasos para poner en ejecución son los siguientes. Lo primero es descargar todo lo relacionado con R.
+Los pasos para poner en ejecución son los siguientes. Lo primero es descargar todo lo relacionado con R y el git con los datos.
 Ir a la pagina web de R y descargarlo para tu sistema operativo, escoger la opción "add path" con el fin de poder ejecutar comandos de R en la terminal de comandos y usando R studio para ver cada aplicacion en ejecucion, se realizan los siguientes pasos que se muestran a continuacion.
 
 Pagina web
